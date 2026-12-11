@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
+import '../../../core/config/api_config.dart';
 
 class AuthService {
-  // Pon aquí la IP de tu servidor de DigitalOcean
-  final String baseUrl = "http://10.16.71.39:8000";
+  final String baseUrl = ApiConfig.baseUrl;
 
   // Paso 1: Pedir el código
   Future<bool> recoverPassword(String email) async {

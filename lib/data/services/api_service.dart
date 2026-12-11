@@ -4,12 +4,10 @@ import 'package:http/http.dart' as http;
 import 'package:flutter_secure_storage/flutter_secure_storage.dart'; // Asegúrate de importar esto
 import '../../common/routing/navigator_key.dart';
 import '../../common/routing/app_routes.dart';
+import '../../core/config/api_config.dart';
 
 class ApiService {
-  // Asegúrate de que esta URL sea la correcta para tu teléfono
-  static const String _baseUrl =
-      'http://10.16.71.39:8000'; // Usa la IP de tu PC
-  //'http://192.168.1.9:8000';
+  static const String _baseUrl = ApiConfig.baseUrl;
   final _storage =
       const FlutterSecureStorage(); // Usamos storage directamente aquí
 
